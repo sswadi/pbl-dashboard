@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1A1A2E;
+  --slate: #16213E;
+  --accent: #0F3460;
+  --teal: #00B4D8;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F8FAFC;
+  color: #1A1A2E;
+}
+
+.font-display { font-family: 'IBM Plex Sans', sans-serif; }
+.font-mono { font-family: 'IBM Plex Mono', monospace; }
+
+.risk-on-track  { @apply bg-green-100 text-green-800 border border-green-200; }
+.risk-behind    { @apply bg-amber-100 text-amber-800 border border-amber-200; }
+.risk-at-risk   { @apply bg-orange-100 text-orange-800 border border-orange-200; }
+.risk-critical  { @apply bg-red-100 text-red-800 border border-red-200; }

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "lib": ["esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "esModuleInterop": true,
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "outDir": "./dist",
+    "paths": { "@/*": ["./src/*"] }
+  },
+  "include": ["src/lib/seed.ts", "src/lib/db.ts"],
+  "exclude": ["node_modules"]
+}

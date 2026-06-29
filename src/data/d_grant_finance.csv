@@ -1,0 +1,19 @@
+grant_id,donor,grant_name,period_start,period_end,covered_districts,reporting_month,budget_line,approved_budget_units,monthly_utilized_units,cumulative_utilized_units,cumulative_utilization_rate,finance_note
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-07,Facilitator orientation,136,42,42,0.3085,Within plan
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-07,Learning material kits,102,31,31,0.3074,Within plan
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-07,Community engagement,80,22,22,0.2750,Under-utilized
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-08,Facilitator orientation,136,50,92,0.6765,On track
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-08,Learning material kits,102,38,69,0.6765,On track
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-08,Community engagement,80,28,50,0.6250,On track
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-09,Facilitator orientation,136,44,136,1.0000,Fully utilized
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-09,Learning material kits,102,33,102,1.0000,Fully utilized
+GRANT_AA_2025,Donor AA,Learning Support Grant AA,2025-07-01,2025-09-30,District A; District B,2025-09,Community engagement,80,30,80,1.0000,Fully utilized
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-07,Teacher training,120,35,35,0.2917,Within plan
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-07,Assessment tools,90,25,25,0.2778,Within plan
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-07,Digital resources,60,15,15,0.2500,Under-utilized
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-08,Teacher training,120,42,77,0.6417,On track
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-08,Assessment tools,90,30,55,0.6111,On track
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-08,Digital resources,60,20,35,0.5833,On track
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-09,Teacher training,120,43,120,1.0000,Fully utilized
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-09,Assessment tools,90,35,90,1.0000,Fully utilized
+GRANT_BB_2025,Donor BB,Education Equity Grant BB,2025-07-01,2025-09-30,District C; District D,2025-09,Digital resources,60,25,60,1.0000,Fully utilized
